@@ -1,35 +1,40 @@
-# Habidar (App Android)
+# Habidar
 
-* O Habidar consiste em um jogo de cálculos matemáticos onde o jogador precisa descobrir o(s) dígito(s) escondido(s) em um cálculo gerado randomicamente. Os acertos somam pontos para o recorde. O peso da pontuação é dado de acordo com o tempo de resposta e as configurações do jogo. Existem 5 tipos de jogos e em cada cálculo 6 opções ordenadas para o jogador escolher qual delas chega a solução.
-* Android 4.2.2
-* Play Store: https://play.google.com/store/apps/details?id=com.myllenno.lucas.habidar
+Jogo Android de cálculos matemáticos em que o jogador deve descobrir o dígito escondido em uma operação gerada aleatoriamente. Cada cálculo apresenta seis opções e os acertos acumulam pontos no recorde. A pontuação pode variar conforme o tempo de resposta e as configurações do jogo.
 
-# Imagens
+- Linguagem: Java;
+- Plataforma: Android;
+- Versão antiga: Android 4.2.2;
+- ID do aplicativo: `com.myllenno.lucas.habidar`;
+- Play Store: https://play.google.com/store/apps/details?id=com.myllenno.lucas.habidar.
 
-> Menu:
+## Funcionalidades
 
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_menu.png" width="200" />
+- Cinco tipos de desafios;
+- Geração aleatória de cálculos;
+- Seis alternativas por questão;
+- Pontuação baseada em tempo e desempenho;
+- Configurações de dificuldade;
+- Registro de recordes;
+- Mensagens de acerto e erro.
 
-> Configurações:
+## Executando o projeto
 
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_definicoes.png" width="200" />
+1. Abra o diretório no Android Studio.
+2. Sincronize o Gradle.
+3. Compile e execute em um aparelho ou emulador Android.
 
-> Escolha dos tipos de jogo:
+## Imagens
 
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_escolha.png" width="200" />
+<img src="img_menu.png" width="200" />
+<img src="img_definicoes.png" width="200" />
+<img src="img_escolha.png" width="200" />
 
-> Telas do jogo:
+<img src="img_tipo1.png" width="200" />
+<img src="img_tipo2.png" width="200" />
+<img src="img_tipo3.png" width="200" />
+<img src="img_tipo4.png" width="200" />
+<img src="img_tipo5.png" width="200" />
 
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_tipo1.png" height="300" />
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_tipo2.png" height="300" />
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_tipo3.png" height="300" />
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_tipo4.png" height="300" />
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_tipo5.png" height="300" />
-
-> Aceito:
-
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_aceito.png" width="200" />
-
-> Falhou:
-
-<img src="https://github.com/lucasmlima08/Habidar/blob/master/img_falhou.png" width="200" />
+<img src="img_aceito.png" width="200" />
+<img src="img_falhou.png" width="200" />
